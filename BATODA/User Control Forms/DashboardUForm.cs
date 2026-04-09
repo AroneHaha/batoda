@@ -25,7 +25,6 @@ namespace BATODA
         public DashboardUForm(DashboardForm mainForm)
         {
             InitializeComponent();
-
             _mainForm = mainForm;
         }
 
