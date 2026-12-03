@@ -37,6 +37,7 @@
             this.CancelStateButton = new BATODA.ButtonStyle();
             this.SaveStateButton = new BATODA.ButtonStyle();
             this.panel7 = new System.Windows.Forms.Panel();
+            this.buttonStyle1 = new BATODA.ButtonStyle();
             this.MassChangeButton = new BATODA.ButtonStyle();
             this.pictureBox10 = new System.Windows.Forms.PictureBox();
             this.pictureBox9 = new System.Windows.Forms.PictureBox();
@@ -85,7 +86,6 @@
             this.MainRecieptFlowPanel = new System.Windows.Forms.FlowLayoutPanel();
             this.PrintButton = new BATODA.ButtonStyle();
             this.CloseReceipt = new BATODA.ButtonStyle();
-            this.buttonStyle1 = new BATODA.ButtonStyle();
             this.MembersTopPanel.SuspendLayout();
             this.panel1.SuspendLayout();
             this.RenewSelectedPanelHolder.SuspendLayout();
@@ -330,6 +330,39 @@
             this.panel7.Size = new System.Drawing.Size(1520, 61);
             this.panel7.TabIndex = 46;
             // 
+            // buttonStyle1
+            // 
+            this.buttonStyle1.BackColor = System.Drawing.Color.White;
+            this.buttonStyle1.BackgroundColor = System.Drawing.Color.White;
+            this.buttonStyle1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.buttonStyle1.BorderRadius = 0;
+            this.buttonStyle1.BorderSize = 1;
+            this.buttonStyle1.ButtonImage = null;
+            this.buttonStyle1.FlatAppearance.BorderSize = 0;
+            this.buttonStyle1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.buttonStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonStyle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.buttonStyle1.HoverBorderColor = System.Drawing.Color.DarkRed;
+            this.buttonStyle1.HoverColor = System.Drawing.Color.DarkRed;
+            this.buttonStyle1.ImageColor = System.Drawing.Color.Black;
+            this.buttonStyle1.ImagePosition = new System.Drawing.Point(10, 8);
+            this.buttonStyle1.ImageSize = new System.Drawing.Size(24, 24);
+            this.buttonStyle1.IsToggled = false;
+            this.buttonStyle1.Location = new System.Drawing.Point(599, 17);
+            this.buttonStyle1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.buttonStyle1.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.buttonStyle1.Name = "buttonStyle1";
+            this.buttonStyle1.PaddingX = 0;
+            this.buttonStyle1.PaddingY = 0;
+            this.buttonStyle1.Size = new System.Drawing.Size(137, 28);
+            this.buttonStyle1.TabIndex = 55;
+            this.buttonStyle1.Text = "Refresh";
+            this.buttonStyle1.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.buttonStyle1.TextOffset = 20;
+            this.buttonStyle1.ToggleColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.buttonStyle1.UseVisualStyleBackColor = false;
+            this.buttonStyle1.Click += new System.EventHandler(this.buttonStyle1_Click);
+            // 
             // MassChangeButton
             // 
             this.MassChangeButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
@@ -454,7 +487,7 @@
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(391, 31);
             this.label7.TabIndex = 43;
-            this.label7.Text = "Tax (Butaw Overview) - 2025";
+            this.label7.Text = "Tax (Butaw Overview) - 2026";
             // 
             // ButawDataGrid
             // 
@@ -671,9 +704,9 @@
             this.MassChangeSelectionPanel.Controls.Add(this.ConfirmSave);
             this.MassChangeSelectionPanel.Controls.Add(this.MassSelectGrid);
             this.MassChangeSelectionPanel.Controls.Add(this.MultiPreviewGrid);
-            this.MassChangeSelectionPanel.Location = new System.Drawing.Point(510, 414);
+            this.MassChangeSelectionPanel.Location = new System.Drawing.Point(510, 249);
             this.MassChangeSelectionPanel.Name = "MassChangeSelectionPanel";
-            this.MassChangeSelectionPanel.Size = new System.Drawing.Size(575, 518);
+            this.MassChangeSelectionPanel.Size = new System.Drawing.Size(575, 683);
             this.MassChangeSelectionPanel.TabIndex = 53;
             this.MassChangeSelectionPanel.Paint += new System.Windows.Forms.PaintEventHandler(this.MassChangeSelectionPanel_Paint);
             // 
@@ -810,7 +843,7 @@
             this.MultiCancel.ImagePosition = new System.Drawing.Point(10, 8);
             this.MultiCancel.ImageSize = new System.Drawing.Size(24, 24);
             this.MultiCancel.IsToggled = false;
-            this.MultiCancel.Location = new System.Drawing.Point(280, 637);
+            this.MultiCancel.Location = new System.Drawing.Point(303, 637);
             this.MultiCancel.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.MultiCancel.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
             this.MultiCancel.Name = "MultiCancel";
@@ -1042,39 +1075,6 @@
             this.CloseReceipt.ToggleColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
             this.CloseReceipt.UseVisualStyleBackColor = false;
             this.CloseReceipt.Click += new System.EventHandler(this.CloseReceipt_Click);
-            // 
-            // buttonStyle1
-            // 
-            this.buttonStyle1.BackColor = System.Drawing.Color.White;
-            this.buttonStyle1.BackgroundColor = System.Drawing.Color.White;
-            this.buttonStyle1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.buttonStyle1.BorderRadius = 0;
-            this.buttonStyle1.BorderSize = 1;
-            this.buttonStyle1.ButtonImage = null;
-            this.buttonStyle1.FlatAppearance.BorderSize = 0;
-            this.buttonStyle1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.buttonStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonStyle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.buttonStyle1.HoverBorderColor = System.Drawing.Color.DarkRed;
-            this.buttonStyle1.HoverColor = System.Drawing.Color.DarkRed;
-            this.buttonStyle1.ImageColor = System.Drawing.Color.Black;
-            this.buttonStyle1.ImagePosition = new System.Drawing.Point(10, 8);
-            this.buttonStyle1.ImageSize = new System.Drawing.Size(24, 24);
-            this.buttonStyle1.IsToggled = false;
-            this.buttonStyle1.Location = new System.Drawing.Point(599, 17);
-            this.buttonStyle1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.buttonStyle1.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.buttonStyle1.Name = "buttonStyle1";
-            this.buttonStyle1.PaddingX = 0;
-            this.buttonStyle1.PaddingY = 0;
-            this.buttonStyle1.Size = new System.Drawing.Size(137, 28);
-            this.buttonStyle1.TabIndex = 55;
-            this.buttonStyle1.Text = "Refresh";
-            this.buttonStyle1.TextColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.buttonStyle1.TextOffset = 20;
-            this.buttonStyle1.ToggleColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.buttonStyle1.UseVisualStyleBackColor = false;
-            this.buttonStyle1.Click += new System.EventHandler(this.buttonStyle1_Click);
             // 
             // FinanceUForm
             // 

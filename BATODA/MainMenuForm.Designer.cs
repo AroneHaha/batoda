@@ -143,22 +143,22 @@
             // MainTime
             // 
             this.MainTime.AutoSize = true;
-            this.MainTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.MainTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.MainTime.ForeColor = System.Drawing.Color.White;
-            this.MainTime.Location = new System.Drawing.Point(1422, 11);
+            this.MainTime.Location = new System.Drawing.Point(1364, 28);
             this.MainTime.Name = "MainTime";
-            this.MainTime.Size = new System.Drawing.Size(80, 20);
+            this.MainTime.Size = new System.Drawing.Size(129, 31);
             this.MainTime.TabIndex = 8;
             this.MainTime.Text = "00:00AM";
             this.MainTime.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // MainDate
             // 
-            this.MainDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.MainDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.MainDate.ForeColor = System.Drawing.Color.White;
-            this.MainDate.Location = new System.Drawing.Point(1106, 9);
+            this.MainDate.Location = new System.Drawing.Point(1044, 28);
             this.MainDate.Name = "MainDate";
-            this.MainDate.Size = new System.Drawing.Size(314, 20);
+            this.MainDate.Size = new System.Drawing.Size(314, 36);
             this.MainDate.TabIndex = 7;
             this.MainDate.Text = "December 6, 2025 (Saturday)";
             this.MainDate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -503,7 +503,7 @@
             this.SettingsPanel.Controls.Add(this.LogOutButton);
             this.SettingsPanel.Location = new System.Drawing.Point(1535, 90);
             this.SettingsPanel.Name = "SettingsPanel";
-            this.SettingsPanel.Size = new System.Drawing.Size(384, 330);
+            this.SettingsPanel.Size = new System.Drawing.Size(384, 276);
             this.SettingsPanel.TabIndex = 6;
             // 
             // panel3
@@ -511,9 +511,9 @@
             this.panel3.Controls.Add(this.pictureBox4);
             this.panel3.Controls.Add(this.label3);
             this.panel3.Controls.Add(this.label4);
-            this.panel3.Location = new System.Drawing.Point(15, 20);
+            this.panel3.Location = new System.Drawing.Point(15, 18);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(362, 106);
+            this.panel3.Size = new System.Drawing.Size(354, 101);
             this.panel3.TabIndex = 98;
             // 
             // pictureBox4
@@ -564,14 +564,14 @@
             this.CreateNewAdminAccountButton.ImagePosition = new System.Drawing.Point(20, 0);
             this.CreateNewAdminAccountButton.ImageSize = new System.Drawing.Size(24, 24);
             this.CreateNewAdminAccountButton.IsToggled = false;
-            this.CreateNewAdminAccountButton.Location = new System.Drawing.Point(21, 149);
+            this.CreateNewAdminAccountButton.Location = new System.Drawing.Point(16, 125);
             this.CreateNewAdminAccountButton.MouseDownColor = System.Drawing.Color.White;
             this.CreateNewAdminAccountButton.Name = "CreateNewAdminAccountButton";
             this.CreateNewAdminAccountButton.PaddingX = 0;
             this.CreateNewAdminAccountButton.PaddingY = 0;
-            this.CreateNewAdminAccountButton.Size = new System.Drawing.Size(343, 59);
+            this.CreateNewAdminAccountButton.Size = new System.Drawing.Size(354, 59);
             this.CreateNewAdminAccountButton.TabIndex = 95;
-            this.CreateNewAdminAccountButton.Text = "Create New Admin Account";
+            this.CreateNewAdminAccountButton.Text = "Transfer Account Ownership";
             this.CreateNewAdminAccountButton.TextColor = System.Drawing.Color.Black;
             this.CreateNewAdminAccountButton.TextOffset = 15;
             this.CreateNewAdminAccountButton.ToggleColor = System.Drawing.Color.Empty;
@@ -597,13 +597,13 @@
             this.LogOutButton.ImagePosition = new System.Drawing.Point(125, 0);
             this.LogOutButton.ImageSize = new System.Drawing.Size(24, 24);
             this.LogOutButton.IsToggled = false;
-            this.LogOutButton.Location = new System.Drawing.Point(8, 248);
+            this.LogOutButton.Location = new System.Drawing.Point(10, 219);
             this.LogOutButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.LogOutButton.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
             this.LogOutButton.Name = "LogOutButton";
             this.LogOutButton.PaddingX = 0;
             this.LogOutButton.PaddingY = 0;
-            this.LogOutButton.Size = new System.Drawing.Size(362, 59);
+            this.LogOutButton.Size = new System.Drawing.Size(362, 46);
             this.LogOutButton.TabIndex = 94;
             this.LogOutButton.Text = "Log Out";
             this.LogOutButton.TextColor = System.Drawing.Color.White;

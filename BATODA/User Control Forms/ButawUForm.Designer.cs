@@ -33,11 +33,12 @@
             this.RenewalHistoryButton = new BATODA.ButtonStyle();
             this.FinanceButton = new BATODA.ButtonStyle();
             this.panel7 = new System.Windows.Forms.Panel();
+            this.PrintButton = new BATODA.ButtonStyle();
             this.pictureBox7 = new System.Windows.Forms.PictureBox();
             this.label7 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.ButawGrid = new System.Windows.Forms.DataGridView();
-            this.PrintButton = new BATODA.ButtonStyle();
+            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
             this.MembersTopPanel.SuspendLayout();
             this.panel7.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
@@ -160,6 +161,7 @@
             // 
             this.panel7.BackColor = System.Drawing.Color.White;
             this.panel7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel7.Controls.Add(this.dateTimePicker1);
             this.panel7.Controls.Add(this.PrintButton);
             this.panel7.Controls.Add(this.pictureBox7);
             this.panel7.Controls.Add(this.label7);
@@ -167,6 +169,39 @@
             this.panel7.Name = "panel7";
             this.panel7.Size = new System.Drawing.Size(1585, 75);
             this.panel7.TabIndex = 51;
+            // 
+            // PrintButton
+            // 
+            this.PrintButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.PrintButton.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.PrintButton.BorderColor = System.Drawing.Color.Red;
+            this.PrintButton.BorderRadius = 0;
+            this.PrintButton.BorderSize = 0;
+            this.PrintButton.ButtonImage = null;
+            this.PrintButton.FlatAppearance.BorderSize = 0;
+            this.PrintButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.PrintButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.PrintButton.ForeColor = System.Drawing.Color.White;
+            this.PrintButton.HoverBorderColor = System.Drawing.Color.DarkRed;
+            this.PrintButton.HoverColor = System.Drawing.Color.DarkRed;
+            this.PrintButton.ImageColor = System.Drawing.Color.Black;
+            this.PrintButton.ImagePosition = new System.Drawing.Point(10, 8);
+            this.PrintButton.ImageSize = new System.Drawing.Size(24, 24);
+            this.PrintButton.IsToggled = false;
+            this.PrintButton.Location = new System.Drawing.Point(1444, 19);
+            this.PrintButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.PrintButton.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.PrintButton.Name = "PrintButton";
+            this.PrintButton.PaddingX = 0;
+            this.PrintButton.PaddingY = 0;
+            this.PrintButton.Size = new System.Drawing.Size(98, 31);
+            this.PrintButton.TabIndex = 60;
+            this.PrintButton.Text = "Print";
+            this.PrintButton.TextColor = System.Drawing.Color.White;
+            this.PrintButton.TextOffset = 20;
+            this.PrintButton.ToggleColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
+            this.PrintButton.UseVisualStyleBackColor = false;
+            this.PrintButton.Click += new System.EventHandler(this.PrintButton_Click);
             // 
             // pictureBox7
             // 
@@ -205,38 +240,15 @@
             this.ButawGrid.Size = new System.Drawing.Size(1585, 743);
             this.ButawGrid.TabIndex = 0;
             // 
-            // PrintButton
+            // dateTimePicker1
             // 
-            this.PrintButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.PrintButton.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.PrintButton.BorderColor = System.Drawing.Color.Red;
-            this.PrintButton.BorderRadius = 0;
-            this.PrintButton.BorderSize = 0;
-            this.PrintButton.ButtonImage = null;
-            this.PrintButton.FlatAppearance.BorderSize = 0;
-            this.PrintButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.PrintButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.PrintButton.ForeColor = System.Drawing.Color.White;
-            this.PrintButton.HoverBorderColor = System.Drawing.Color.DarkRed;
-            this.PrintButton.HoverColor = System.Drawing.Color.DarkRed;
-            this.PrintButton.ImageColor = System.Drawing.Color.Black;
-            this.PrintButton.ImagePosition = new System.Drawing.Point(10, 8);
-            this.PrintButton.ImageSize = new System.Drawing.Size(24, 24);
-            this.PrintButton.IsToggled = false;
-            this.PrintButton.Location = new System.Drawing.Point(1463, 19);
-            this.PrintButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.PrintButton.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.PrintButton.Name = "PrintButton";
-            this.PrintButton.PaddingX = 0;
-            this.PrintButton.PaddingY = 0;
-            this.PrintButton.Size = new System.Drawing.Size(98, 33);
-            this.PrintButton.TabIndex = 60;
-            this.PrintButton.Text = "Print";
-            this.PrintButton.TextColor = System.Drawing.Color.White;
-            this.PrintButton.TextOffset = 20;
-            this.PrintButton.ToggleColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
-            this.PrintButton.UseVisualStyleBackColor = false;
-            this.PrintButton.Click += new System.EventHandler(this.PrintButton_Click);
+            this.dateTimePicker1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dateTimePicker1.Location = new System.Drawing.Point(1284, 19);
+            this.dateTimePicker1.Name = "dateTimePicker1";
+            this.dateTimePicker1.Size = new System.Drawing.Size(154, 31);
+            this.dateTimePicker1.TabIndex = 63;
+            this.dateTimePicker1.Value = new System.DateTime(2026, 4, 11, 0, 0, 0, 0);
             // 
             // ButawUForm
             // 
@@ -270,5 +282,6 @@
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.DataGridView ButawGrid;
         private ButtonStyle PrintButton;
+        private System.Windows.Forms.DateTimePicker dateTimePicker1;
     }
 }

@@ -184,7 +184,7 @@ namespace BATODA
         }
         private void FareMatrixButton_Click(object sender, EventArgs e)
         {
-            ActivateMainButton("Fare Matrix");
+            ActivateMainButton("FareMatrix");
             DisplayClass.ShowMain(new FareMatrixUForm());
             TopPanelText.Text = "FARE MATRIX";
             SubTopPanel.Text = "Check the latest fare around bulakan";

@@ -34,8 +34,6 @@ namespace BATODA.Modules.Dashboard_Module.Dashboard_Classes
             }
         }
 
-
-
         // MEMBER MODULE
         public void LogAddMember(string memberFullName)
         {

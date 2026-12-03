@@ -38,6 +38,7 @@
             this.label7 = new System.Windows.Forms.Label();
             this.TransferMembershipHistoryGrid = new System.Windows.Forms.DataGridView();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
             this.MembersTopPanel.SuspendLayout();
             this.panel7.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
@@ -161,6 +162,7 @@
             // 
             this.panel7.BackColor = System.Drawing.Color.White;
             this.panel7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel7.Controls.Add(this.dateTimePicker1);
             this.panel7.Controls.Add(this.ApplyFilterBtn);
             this.panel7.Controls.Add(this.pictureBox7);
             this.panel7.Controls.Add(this.label7);
@@ -187,13 +189,13 @@
             this.ApplyFilterBtn.ImagePosition = new System.Drawing.Point(10, 8);
             this.ApplyFilterBtn.ImageSize = new System.Drawing.Size(24, 24);
             this.ApplyFilterBtn.IsToggled = false;
-            this.ApplyFilterBtn.Location = new System.Drawing.Point(1459, 21);
+            this.ApplyFilterBtn.Location = new System.Drawing.Point(1440, 21);
             this.ApplyFilterBtn.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.ApplyFilterBtn.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
             this.ApplyFilterBtn.Name = "ApplyFilterBtn";
             this.ApplyFilterBtn.PaddingX = 0;
             this.ApplyFilterBtn.PaddingY = 0;
-            this.ApplyFilterBtn.Size = new System.Drawing.Size(98, 33);
+            this.ApplyFilterBtn.Size = new System.Drawing.Size(98, 31);
             this.ApplyFilterBtn.TabIndex = 53;
             this.ApplyFilterBtn.Text = "Print";
             this.ApplyFilterBtn.TextColor = System.Drawing.Color.White;
@@ -239,6 +241,16 @@
             this.panel1.Size = new System.Drawing.Size(1585, 810);
             this.panel1.TabIndex = 20;
             // 
+            // dateTimePicker1
+            // 
+            this.dateTimePicker1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dateTimePicker1.Location = new System.Drawing.Point(1280, 21);
+            this.dateTimePicker1.Name = "dateTimePicker1";
+            this.dateTimePicker1.Size = new System.Drawing.Size(154, 31);
+            this.dateTimePicker1.TabIndex = 63;
+            this.dateTimePicker1.Value = new System.DateTime(2026, 4, 11, 0, 0, 0, 0);
+            // 
             // TransferRecordMemberUForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -274,5 +286,6 @@
         private System.Windows.Forms.DataGridView TransferMembershipHistoryGrid;
         private System.Windows.Forms.Panel panel1;
         private ButtonStyle ApplyFilterBtn;
+        private System.Windows.Forms.DateTimePicker dateTimePicker1;
     }
 }

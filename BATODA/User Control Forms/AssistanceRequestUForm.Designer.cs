@@ -156,6 +156,7 @@
             this.TotalReqLbl = new System.Windows.Forms.Label();
             this.label48 = new System.Windows.Forms.Label();
             this.OpenProof = new System.Windows.Forms.OpenFileDialog();
+            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
             this.MembersTopPanel.SuspendLayout();
             this.panel1.SuspendLayout();
             this.FillUpFormPanel.SuspendLayout();
@@ -284,6 +285,7 @@
             // 
             this.panel1.BackColor = System.Drawing.Color.White;
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel1.Controls.Add(this.dateTimePicker1);
             this.panel1.Controls.Add(this.FillUpFormPanel);
             this.panel1.Controls.Add(this.CreateTicketPanel);
             this.panel1.Controls.Add(this.panel30);
@@ -1079,13 +1081,13 @@
             this.ApplyButton.ImagePosition = new System.Drawing.Point(10, 8);
             this.ApplyButton.ImageSize = new System.Drawing.Size(24, 24);
             this.ApplyButton.IsToggled = false;
-            this.ApplyButton.Location = new System.Drawing.Point(1449, 18);
+            this.ApplyButton.Location = new System.Drawing.Point(1449, 19);
             this.ApplyButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.ApplyButton.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
             this.ApplyButton.Name = "ApplyButton";
             this.ApplyButton.PaddingX = 0;
             this.ApplyButton.PaddingY = 0;
-            this.ApplyButton.Size = new System.Drawing.Size(112, 32);
+            this.ApplyButton.Size = new System.Drawing.Size(112, 31);
             this.ApplyButton.TabIndex = 59;
             this.ApplyButton.Text = "Refresh";
             this.ApplyButton.TextColor = System.Drawing.Color.White;
@@ -1820,6 +1822,16 @@
             // 
             this.OpenProof.FileName = "openFileDialog1";
             // 
+            // dateTimePicker1
+            // 
+            this.dateTimePicker1.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dateTimePicker1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dateTimePicker1.Location = new System.Drawing.Point(1298, 19);
+            this.dateTimePicker1.Name = "dateTimePicker1";
+            this.dateTimePicker1.Size = new System.Drawing.Size(145, 31);
+            this.dateTimePicker1.TabIndex = 66;
+            // 
             // AssistanceRequestUForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -2044,5 +2056,6 @@
         private System.Windows.Forms.PictureBox pictureBox8;
         private ButtonStyle CreateTicketCancelBtn;
         private ButtonStyle ConfirmationPanelCancelBtn;
+        private System.Windows.Forms.DateTimePicker dateTimePicker1;
     }
 }

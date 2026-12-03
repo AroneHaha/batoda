@@ -36,7 +36,6 @@ namespace BATODA.Modules.Inbox_Module.Gform_Classes
             });
 
             return _service;
-
         }
 
         public List<GFormResponseModel> GetResponses(string spreadsheetId, string range)
@@ -72,9 +71,6 @@ namespace BATODA.Modules.Inbox_Module.Gform_Classes
 
             return result;
         }
-
-
-
     }
 
 }

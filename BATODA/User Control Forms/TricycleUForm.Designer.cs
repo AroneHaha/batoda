@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
             this.MembersTopPanel = new System.Windows.Forms.Panel();
             this.TransferRecordButton = new BATODA.ButtonStyle();
             this.RegisteredVehicleButton = new BATODA.ButtonStyle();
@@ -66,9 +66,9 @@
             this.SuspendedLbl = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
             this.EditTrycPanel = new System.Windows.Forms.Panel();
+            this.EditBodyNoLbl = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
             this.panel9 = new System.Windows.Forms.Panel();
-            this.EditBodyNoLbl = new System.Windows.Forms.Label();
             this.SaveChangesButton = new BATODA.ButtonStyle();
             this.CancelEditButton = new BATODA.ButtonStyle();
             this.label12 = new System.Windows.Forms.Label();
@@ -344,24 +344,24 @@
             // 
             this.TricycleGrid.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
             this.TricycleGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.TricycleGrid.DefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle7.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle7.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle7.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle7.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle7.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.TricycleGrid.DefaultCellStyle = dataGridViewCellStyle7;
             this.TricycleGrid.Location = new System.Drawing.Point(26, 79);
             this.TricycleGrid.Name = "TricycleGrid";
-            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.TricycleGrid.RowHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle8.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle8.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.TricycleGrid.RowHeadersDefaultCellStyle = dataGridViewCellStyle8;
             this.TricycleGrid.Size = new System.Drawing.Size(1532, 595);
             this.TricycleGrid.TabIndex = 34;
             this.TricycleGrid.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.TricycleGrid_CellContentClick);
@@ -432,6 +432,8 @@
             this.StatusCmb.Name = "StatusCmb";
             this.StatusCmb.Size = new System.Drawing.Size(187, 33);
             this.StatusCmb.TabIndex = 27;
+            this.StatusCmb.Text = "Activity";
+            this.StatusCmb.SelectedIndexChanged += new System.EventHandler(this.StatusCmb_SelectedIndexChanged);
             // 
             // OrderCmb
             // 
@@ -609,7 +611,7 @@
             this.CodingLbl.AutoSize = true;
             this.CodingLbl.BackColor = System.Drawing.Color.Transparent;
             this.CodingLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CodingLbl.Location = new System.Drawing.Point(54, 74);
+            this.CodingLbl.Location = new System.Drawing.Point(43, 74);
             this.CodingLbl.Name = "CodingLbl";
             this.CodingLbl.Size = new System.Drawing.Size(97, 39);
             this.CodingLbl.TabIndex = 54;
@@ -684,6 +686,16 @@
             this.EditTrycPanel.Size = new System.Drawing.Size(839, 532);
             this.EditTrycPanel.TabIndex = 56;
             // 
+            // EditBodyNoLbl
+            // 
+            this.EditBodyNoLbl.AutoSize = true;
+            this.EditBodyNoLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.EditBodyNoLbl.Location = new System.Drawing.Point(488, 24);
+            this.EditBodyNoLbl.Name = "EditBodyNoLbl";
+            this.EditBodyNoLbl.Size = new System.Drawing.Size(222, 33);
+            this.EditBodyNoLbl.TabIndex = 77;
+            this.EditBodyNoLbl.Text = "BATODA (027)";
+            // 
             // label15
             // 
             this.label15.AutoSize = true;
@@ -719,16 +731,6 @@
             this.panel9.Name = "panel9";
             this.panel9.Size = new System.Drawing.Size(769, 427);
             this.panel9.TabIndex = 79;
-            // 
-            // EditBodyNoLbl
-            // 
-            this.EditBodyNoLbl.AutoSize = true;
-            this.EditBodyNoLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.EditBodyNoLbl.Location = new System.Drawing.Point(488, 24);
-            this.EditBodyNoLbl.Name = "EditBodyNoLbl";
-            this.EditBodyNoLbl.Size = new System.Drawing.Size(222, 33);
-            this.EditBodyNoLbl.TabIndex = 77;
-            this.EditBodyNoLbl.Text = "BATODA (027)";
             // 
             // SaveChangesButton
             // 

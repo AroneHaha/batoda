@@ -58,6 +58,10 @@
             this.label7 = new System.Windows.Forms.Label();
             this.panel8 = new System.Windows.Forms.Panel();
             this.panel29 = new System.Windows.Forms.Panel();
+            this.QuickActionReviewActionButton = new BATODA.ButtonStyle();
+            this.QuickActionChangeVehicleButton = new BATODA.ButtonStyle();
+            this.QuickActionTransferMemberButton = new BATODA.ButtonStyle();
+            this.QuickActionNewMemberButton = new BATODA.ButtonStyle();
             this.label14 = new System.Windows.Forms.Label();
             this.panel9 = new System.Windows.Forms.Panel();
             this.panel10 = new System.Windows.Forms.Panel();
@@ -67,10 +71,6 @@
             this.label17 = new System.Windows.Forms.Label();
             this.label16 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
-            this.QuickActionReviewActionButton = new BATODA.ButtonStyle();
-            this.QuickActionChangeVehicleButton = new BATODA.ButtonStyle();
-            this.QuickActionTransferMemberButton = new BATODA.ButtonStyle();
-            this.QuickActionNewMemberButton = new BATODA.ButtonStyle();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel2.SuspendLayout();
@@ -226,7 +226,7 @@
             this.panel4.Controls.Add(this.pictureBox7);
             this.panel4.Location = new System.Drawing.Point(15, 343);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(1054, 559);
+            this.panel4.Size = new System.Drawing.Size(1054, 613);
             this.panel4.TabIndex = 1;
             // 
             // SystemLogGrid
@@ -235,7 +235,7 @@
             this.SystemLogGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.SystemLogGrid.Location = new System.Drawing.Point(24, 69);
             this.SystemLogGrid.Name = "SystemLogGrid";
-            this.SystemLogGrid.Size = new System.Drawing.Size(1004, 463);
+            this.SystemLogGrid.Size = new System.Drawing.Size(1004, 523);
             this.SystemLogGrid.TabIndex = 0;
             // 
             // label4
@@ -398,110 +398,16 @@
             this.panel8.Controls.Add(this.label14);
             this.panel8.Location = new System.Drawing.Point(1078, 343);
             this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(523, 314);
+            this.panel8.Size = new System.Drawing.Size(523, 332);
             this.panel8.TabIndex = 2;
             // 
             // panel29
             // 
             this.panel29.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(52)))), ((int)(((byte)(52)))));
-            this.panel29.Location = new System.Drawing.Point(20, 59);
+            this.panel29.Location = new System.Drawing.Point(20, 63);
             this.panel29.Name = "panel29";
             this.panel29.Size = new System.Drawing.Size(480, 3);
             this.panel29.TabIndex = 91;
-            // 
-            // label14
-            // 
-            this.label14.AutoSize = true;
-            this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(21, 20);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(195, 33);
-            this.label14.TabIndex = 5;
-            this.label14.Text = "Quick Actions";
-            // 
-            // panel9
-            // 
-            this.panel9.BackColor = System.Drawing.Color.White;
-            this.panel9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel9.Controls.Add(this.panel10);
-            this.panel9.Controls.Add(this.panel12);
-            this.panel9.Controls.Add(this.EventsLbl);
-            this.panel9.Controls.Add(this.CompletedEventsLbl);
-            this.panel9.Controls.Add(this.label17);
-            this.panel9.Controls.Add(this.label16);
-            this.panel9.Controls.Add(this.label15);
-            this.panel9.Location = new System.Drawing.Point(1077, 663);
-            this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(524, 239);
-            this.panel9.TabIndex = 2;
-            // 
-            // panel10
-            // 
-            this.panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(52)))), ((int)(((byte)(52)))));
-            this.panel10.Location = new System.Drawing.Point(21, 198);
-            this.panel10.Name = "panel10";
-            this.panel10.Size = new System.Drawing.Size(480, 3);
-            this.panel10.TabIndex = 93;
-            // 
-            // panel12
-            // 
-            this.panel12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(52)))), ((int)(((byte)(52)))));
-            this.panel12.Location = new System.Drawing.Point(21, 73);
-            this.panel12.Name = "panel12";
-            this.panel12.Size = new System.Drawing.Size(480, 3);
-            this.panel12.TabIndex = 92;
-            // 
-            // EventsLbl
-            // 
-            this.EventsLbl.AutoSize = true;
-            this.EventsLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.EventsLbl.Location = new System.Drawing.Point(386, 102);
-            this.EventsLbl.Name = "EventsLbl";
-            this.EventsLbl.Size = new System.Drawing.Size(88, 20);
-            this.EventsLbl.TabIndex = 44;
-            this.EventsLbl.Text = "10 event(s)";
-            this.EventsLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // CompletedEventsLbl
-            // 
-            this.CompletedEventsLbl.AutoSize = true;
-            this.CompletedEventsLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CompletedEventsLbl.Location = new System.Drawing.Point(385, 144);
-            this.CompletedEventsLbl.Name = "CompletedEventsLbl";
-            this.CompletedEventsLbl.Size = new System.Drawing.Size(79, 20);
-            this.CompletedEventsLbl.TabIndex = 43;
-            this.CompletedEventsLbl.Text = "9 event(s)";
-            this.CompletedEventsLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label17
-            // 
-            this.label17.AutoSize = true;
-            this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label17.Location = new System.Drawing.Point(46, 99);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(104, 24);
-            this.label17.TabIndex = 42;
-            this.label17.Text = "This Month";
-            // 
-            // label16
-            // 
-            this.label16.AutoSize = true;
-            this.label16.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label16.Location = new System.Drawing.Point(46, 140);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(102, 24);
-            this.label16.TabIndex = 41;
-            this.label16.Text = "Completed";
-            // 
-            // label15
-            // 
-            this.label15.AutoSize = true;
-            this.label15.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label15.Location = new System.Drawing.Point(22, 20);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(244, 33);
-            this.label15.TabIndex = 5;
-            this.label15.Text = "Upcoming Events";
             // 
             // QuickActionReviewActionButton
             // 
@@ -520,7 +426,7 @@
             this.QuickActionReviewActionButton.ImagePosition = new System.Drawing.Point(0, 0);
             this.QuickActionReviewActionButton.ImageSize = new System.Drawing.Size(32, 32);
             this.QuickActionReviewActionButton.IsToggled = false;
-            this.QuickActionReviewActionButton.Location = new System.Drawing.Point(44, 238);
+            this.QuickActionReviewActionButton.Location = new System.Drawing.Point(44, 256);
             this.QuickActionReviewActionButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.QuickActionReviewActionButton.MouseDownColor = System.Drawing.Color.DarkGray;
             this.QuickActionReviewActionButton.Name = "QuickActionReviewActionButton";
@@ -552,7 +458,7 @@
             this.QuickActionChangeVehicleButton.ImagePosition = new System.Drawing.Point(0, 0);
             this.QuickActionChangeVehicleButton.ImageSize = new System.Drawing.Size(32, 32);
             this.QuickActionChangeVehicleButton.IsToggled = false;
-            this.QuickActionChangeVehicleButton.Location = new System.Drawing.Point(44, 185);
+            this.QuickActionChangeVehicleButton.Location = new System.Drawing.Point(44, 197);
             this.QuickActionChangeVehicleButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.QuickActionChangeVehicleButton.MouseDownColor = System.Drawing.Color.DarkGray;
             this.QuickActionChangeVehicleButton.Name = "QuickActionChangeVehicleButton";
@@ -584,7 +490,7 @@
             this.QuickActionTransferMemberButton.ImagePosition = new System.Drawing.Point(0, 0);
             this.QuickActionTransferMemberButton.ImageSize = new System.Drawing.Size(32, 32);
             this.QuickActionTransferMemberButton.IsToggled = false;
-            this.QuickActionTransferMemberButton.Location = new System.Drawing.Point(44, 132);
+            this.QuickActionTransferMemberButton.Location = new System.Drawing.Point(44, 138);
             this.QuickActionTransferMemberButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.QuickActionTransferMemberButton.MouseDownColor = System.Drawing.Color.DarkGray;
             this.QuickActionTransferMemberButton.Name = "QuickActionTransferMemberButton";
@@ -617,7 +523,7 @@
             this.QuickActionNewMemberButton.ImagePosition = new System.Drawing.Point(0, 0);
             this.QuickActionNewMemberButton.ImageSize = new System.Drawing.Size(32, 32);
             this.QuickActionNewMemberButton.IsToggled = false;
-            this.QuickActionNewMemberButton.Location = new System.Drawing.Point(44, 79);
+            this.QuickActionNewMemberButton.Location = new System.Drawing.Point(44, 80);
             this.QuickActionNewMemberButton.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.QuickActionNewMemberButton.MouseDownColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
             this.QuickActionNewMemberButton.Name = "QuickActionNewMemberButton";
@@ -631,6 +537,100 @@
             this.QuickActionNewMemberButton.ToggleColor = System.Drawing.Color.FromArgb(((int)(((byte)(173)))), ((int)(((byte)(46)))), ((int)(((byte)(36)))));
             this.QuickActionNewMemberButton.UseVisualStyleBackColor = false;
             this.QuickActionNewMemberButton.Click += new System.EventHandler(this.QuickActionNewMemberButton_Click);
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label14.Location = new System.Drawing.Point(21, 23);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(195, 33);
+            this.label14.TabIndex = 5;
+            this.label14.Text = "Quick Actions";
+            // 
+            // panel9
+            // 
+            this.panel9.BackColor = System.Drawing.Color.White;
+            this.panel9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel9.Controls.Add(this.panel10);
+            this.panel9.Controls.Add(this.panel12);
+            this.panel9.Controls.Add(this.EventsLbl);
+            this.panel9.Controls.Add(this.CompletedEventsLbl);
+            this.panel9.Controls.Add(this.label17);
+            this.panel9.Controls.Add(this.label16);
+            this.panel9.Controls.Add(this.label15);
+            this.panel9.Location = new System.Drawing.Point(1077, 681);
+            this.panel9.Name = "panel9";
+            this.panel9.Size = new System.Drawing.Size(524, 275);
+            this.panel9.TabIndex = 2;
+            // 
+            // panel10
+            // 
+            this.panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(52)))), ((int)(((byte)(52)))));
+            this.panel10.Location = new System.Drawing.Point(21, 212);
+            this.panel10.Name = "panel10";
+            this.panel10.Size = new System.Drawing.Size(480, 3);
+            this.panel10.TabIndex = 93;
+            // 
+            // panel12
+            // 
+            this.panel12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(52)))), ((int)(((byte)(52)))));
+            this.panel12.Location = new System.Drawing.Point(21, 87);
+            this.panel12.Name = "panel12";
+            this.panel12.Size = new System.Drawing.Size(480, 3);
+            this.panel12.TabIndex = 92;
+            // 
+            // EventsLbl
+            // 
+            this.EventsLbl.AutoSize = true;
+            this.EventsLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.EventsLbl.Location = new System.Drawing.Point(386, 116);
+            this.EventsLbl.Name = "EventsLbl";
+            this.EventsLbl.Size = new System.Drawing.Size(88, 20);
+            this.EventsLbl.TabIndex = 44;
+            this.EventsLbl.Text = "10 event(s)";
+            this.EventsLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // CompletedEventsLbl
+            // 
+            this.CompletedEventsLbl.AutoSize = true;
+            this.CompletedEventsLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.CompletedEventsLbl.Location = new System.Drawing.Point(385, 158);
+            this.CompletedEventsLbl.Name = "CompletedEventsLbl";
+            this.CompletedEventsLbl.Size = new System.Drawing.Size(79, 20);
+            this.CompletedEventsLbl.TabIndex = 43;
+            this.CompletedEventsLbl.Text = "9 event(s)";
+            this.CompletedEventsLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label17
+            // 
+            this.label17.AutoSize = true;
+            this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label17.Location = new System.Drawing.Point(46, 113);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(104, 24);
+            this.label17.TabIndex = 42;
+            this.label17.Text = "This Month";
+            // 
+            // label16
+            // 
+            this.label16.AutoSize = true;
+            this.label16.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label16.Location = new System.Drawing.Point(46, 154);
+            this.label16.Name = "label16";
+            this.label16.Size = new System.Drawing.Size(102, 24);
+            this.label16.TabIndex = 41;
+            this.label16.Text = "Completed";
+            // 
+            // label15
+            // 
+            this.label15.AutoSize = true;
+            this.label15.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label15.Location = new System.Drawing.Point(22, 34);
+            this.label15.Name = "label15";
+            this.label15.Size = new System.Drawing.Size(244, 33);
+            this.label15.TabIndex = 5;
+            this.label15.Text = "Upcoming Events";
             // 
             // DashboardUForm
             // 

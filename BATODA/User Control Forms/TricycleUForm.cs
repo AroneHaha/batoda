@@ -81,7 +81,7 @@ namespace BATODA
         private void RegisteredVehicleUForm_Load(object sender, EventArgs e)
         {
             DisplayClass.SetPlaceholder(SearchTextBox, "Search Member");
-            DisplayClass.SetPlaceholder(StatusCmb, "Brand", "Operational", "Unavailable");
+            DisplayClass.SetPlaceholder(StatusCmb, "Activity", "Operational", "Unavailable");
             DisplayClass.SetPlaceholder(OrderCmb, "Order By", "Ascending", "Descending");
             TricycleRepository.UpdateStatusLabels(OperationalLbl, UnavailableLbl, SuspendedLbl, CodingLbl);
             LoadTricycleGrid();
@@ -341,5 +341,9 @@ namespace BATODA
 
         }
 
+        private void StatusCmb_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
